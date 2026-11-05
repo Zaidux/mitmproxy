@@ -8,6 +8,18 @@
 ## Unreleased: mitmproxy next
 
 
+## 04 November 2026: riciplay-mitmproxy 12.3.1.1
+
+- Publish an explicitly named, temporary compatibility distribution based on
+  the unmodified mitmproxy 12.3.1 runtime at upstream commit
+  `51c1d6b2d8d3367a773411eb7a3eeccec82b3ea7`.
+- Require Tornado 6.6, which contains the fixes for CVE-2026-115927,
+  CVE-2026-116577, and CVE-2026-116578. This is the same compatibility change
+  proposed upstream in mitmproxy#8566.
+- Add a bounded maintenance and return-to-upstream policy. No feature or
+  behavioral patches are carried by this fork.
+
+
 ## 25 October 2026: mitmproxy 12.3.1
 
 - **Security:** Require Brotli 1.2.1 to include the upstream decoder fix for
