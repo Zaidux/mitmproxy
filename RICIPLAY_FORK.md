@@ -2,7 +2,7 @@
 
 `riciplay-mitmproxy` is a temporary, independently named distribution of the
 upstream `mitmproxy` Python package. It exists only to let Riciplay install the
-security-fixed Tornado 6.6 release while upstream package metadata still caps
+security-fixed Tornado 6.6.1 release while upstream package metadata still caps
 Tornado at 6.5.x.
 
 ## Provenance
@@ -12,9 +12,9 @@ Tornado at 6.5.x.
   `51c1d6b2d8d3367a773411eb7a3eeccec82b3ea7`
 - Compatibility proposal: <https://github.com/mitmproxy/mitmproxy/pull/8566>
 - Fork source branch:
-  <https://github.com/Zaidux/mitmproxy/tree/releases/riciplay-12.3.1.1>
+  <https://github.com/Zaidux/mitmproxy/tree/releases/riciplay-12.3.1.2>
 - Distribution name: `riciplay-mitmproxy`
-- Distribution version: `12.3.1.1`
+- Distribution version: `12.3.1.2`
 - Import package and console scripts: unchanged (`mitmproxy`, `mitmdump`,
   `mitmweb`)
 
@@ -49,7 +49,7 @@ This is a compatibility fork, not a feature fork.
 ## Return to upstream
 
 Riciplay will stop using this distribution once an official PyPI mitmproxy
-release supports a non-vulnerable Tornado version at or above 6.6 and passes
+release supports a non-vulnerable Tornado version at or above 6.6.1 and passes
 Riciplay's proxy, MiniProxy, launcher, clean-resolution, and audit gates.
 
 The migration will be a normal Riciplay and MiniProxy metadata release that

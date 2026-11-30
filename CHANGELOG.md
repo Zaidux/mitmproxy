@@ -7,6 +7,8 @@
 
 ## Unreleased: mitmproxy next
 
+- **riciplay-mitmproxy 12.3.1.2:** Require Tornado 6.6.1 for the follow-up
+  [RedirectHandler security fix (CVE-2026-126347)](https://github.com/advisories/GHSA-5cjw-f85j-cv6r).
 
 ## 04 November 2026: riciplay-mitmproxy 12.3.1.1
 

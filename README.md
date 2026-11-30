@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > This source branch publishes the temporary **`riciplay-mitmproxy`**
 > compatibility distribution. It is based exactly on upstream mitmproxy
-> 12.3.1 and changes no proxy runtime code; it gives the patched Tornado 6.6
+> 12.3.1 and changes no proxy runtime code; it gives the patched Tornado 6.6.1
 > dependency graph a distinct package identity while
 > [mitmproxy#8566](https://github.com/mitmproxy/mitmproxy/pull/8566) is pending.
 > See [RICIPLAY_FORK.md](RICIPLAY_FORK.md) for provenance, maintenance scope,
